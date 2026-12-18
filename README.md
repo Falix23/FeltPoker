@@ -1,6 +1,6 @@
 # FeltPoker · 德州扑克
 
-一人对战 1 至 8 位电脑对手。完全离线、静音，所有筹码都是游戏内的整数。macOS 应用和单文件 HTML 共用同一套牌桌、规则与电脑策略。
+一人对战 1 至 8 位电脑对手。所有筹码都是游戏内的整数。macOS 应用和单文件 HTML 共用同一套牌桌、规则与电脑策略。
 
 **[下载 macOS 应用](https://github.com/Falix23/FeltPoker/releases/latest/download/FeltPoker-macOS.zip)**　·　**[下载单文件 HTML](https://github.com/Falix23/FeltPoker/releases/latest/download/FeltPoker.html)**　·　[全部版本](https://github.com/Falix23/FeltPoker/releases)
 
