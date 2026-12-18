@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'">
+  <title>德州扑克</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><nav id="tools" aria-label="牌桌工具"></nav></header>
+  <main>
+    <canvas id="texture" width="220" height="220" aria-hidden="true"></canvas>
+    <section id="felt" aria-label="牌桌">
+      <div class="rail" aria-hidden="true"><div></div></div>
+      <div id="center"></div>
+      <div id="seats"></div>
+      <div id="hero"></div>
+    </section>
+  </main>
+  <footer><div id="controls" aria-live="polite"></div></footer>
+  <dialog id="dialog" aria-labelledby="title"></dialog>
+  <script src="evaluator.js"></script>
+  <script src="table.js"></script>
+  <script src="preflop.js"></script>
+  <script src="subgame.js"></script>
+  <script src="ranges.js"></script>
+  <script src="bot.js"></script>
+  <script src="art.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

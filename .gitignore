@@ -1,0 +1,5 @@
+.DS_Store
+*.app/
+.felt-build.*/
+dist/
+node_modules/

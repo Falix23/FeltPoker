@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="green" x2=".28" y2="1">
+      <stop stop-color="#20906c"/><stop offset="1" stop-color="#084032"/>
+    </linearGradient>
+    <linearGradient id="paper" x2=".37" y2="1">
+      <stop stop-color="#ffffff"/><stop offset="1" stop-color="#fff1d4"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".24" y2="1">
+      <stop stop-color="#ffea9e"/><stop offset="1" stop-color="#da993d"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#071e17" flood-opacity=".38"/>
+    </filter>
+    <g id="ace">
+      <rect width="356" height="502" rx="34" y="7" fill="#d7c795"/>
+      <rect width="356" height="502" rx="34" fill="url(#paper)"/>
+      <path d="M23 99L49 29H62L89 99H73L67 82H43L36 99ZM47 69H64L55 45Z" fill="currentColor"/>
+    </g>
+    <path id="spade" d="M0-45C-10-26-40-14-40 10C-40 33-13 37-4 18Q-5 35-17 43H17Q5 35 4 18C13 37 40 33 40 10C40-14 10-26 0-45Z"/>
+    <path id="heart" d="M0 43C-7 27-41 7-41-17C-41-42-12-49 0-27C12-49 41-42 41-17C41 7 7 27 0 43Z"/>
+  </defs>
+  <rect x="99" y="99" width="826" height="826" rx="188" fill="url(#green)" filter="url(#shadow)"/>
+  <rect x="105" y="105" width="814" height="814" rx="182" fill="none" stroke="#ffffff" stroke-opacity=".17" stroke-width="8"/>
+  <rect x="140" y="140" width="744" height="744" rx="151" stroke="#ffda7f" stroke-opacity=".65" stroke-width="5" fill="none"/>
+  <g transform="translate(233,266) rotate(-13 178 251)" filter="url(#shadow)" color="#cc3c32">
+    <use href="#ace"/>
+    <use href="#heart" transform="translate(55 135) scale(.6)" fill="#ce3c32"/>
+    <use href="#heart" transform="translate(178 257) scale(2.68)" fill="#ce3c32"/>
+  </g>
+  <g transform="translate(435,231) rotate(12 178 251)" filter="url(#shadow)" color="#14272a">
+    <use href="#ace"/>
+    <use href="#spade" transform="translate(55 135) scale(.6)" fill="#14272a"/>
+    <use href="#spade" transform="translate(184 248) scale(2.9)" fill="#14272a"/>
+    <path d="M184 182l15 48 42 14-42 14-15 55-15-55-42-14 42-14Z" fill="url(#gold)"/>
+    <use href="#spade" transform="translate(303 367) scale(-.6)" fill="#14272a"/>
+    <path d="M23 99L49 29H62L89 99H73L67 82H43L36 99ZM47 69H64L55 45Z" fill="#14272a" transform="translate(356 502) rotate(180)"/>
+  </g>
+  <g transform="translate(366 685) rotate(-12)" filter="url(#shadow)">
+    <circle r="140" cy="10" fill="#9d5626"/>
+    <circle r="140" fill="url(#gold)"/>
+    <circle r="118" stroke="#fff1cc" stroke-width="36" stroke-dasharray="46.34 46.34" fill="none"/>
+    <circle r="91" stroke="#92551b" stroke-width="6" fill="#fff1ca"/>
+    <text x="-4" y="37" font-family="Arial" font-weight="bold" font-size="109" letter-spacing="-5" text-anchor="middle" fill="#a15e20">20</text>
+  </g>
+</svg>
